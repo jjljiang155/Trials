@@ -70,6 +70,7 @@ public class FXController : MonoBehaviour
         FX_BleedPoint,
     }
 
+    public const FXMaterial DEFAULT_FX_MATERIAL = FXMaterial.Metal;
     public enum FXMaterial
     {
         Blood,
@@ -247,6 +248,10 @@ public class FXController : MonoBehaviour
         SoundFXAssetManager.PlaySound(source, volume, "Sword", material.ToString(), state.ToString());
     }
 
+    public static AudioClip GetSwordHitSound(FXMaterial material, DamageSoundState state)
+    {
+        return SoundFXAssetManager.GetSound("Sword", material.ToString(), state.ToString());
+    }
     public static Color GetColorFromDamageType(DamageType damageType)
     {
         return instance.colorFromDamageType[damageType];
@@ -300,6 +305,27 @@ public class FXController : MonoBehaviour
         PlaySwordHitSound(audioSource, material, isTypedBlock);
         return newFX;
     }
+
+    // convert a physics material to its corresponding FX material
+    public static FXMaterial GetFXMaterialFromPhysicsMaterial(PhysicMaterial material)
+    {
+        if (material == null)
+        {
+            return DEFAULT_FX_MATERIAL;
+        }
+
+        string materialName = material.name;
+        string[] allMaterials = typeof(FXMaterial).GetEnumNames();
+        for (int i = 0; i < allMaterials.Length; i++)
+        {
+            string fxm = allMaterials[i];
+            if (materialName.ToLower().Contains(fxm.ToLower()))
+            {
+                return (FXMaterial)i;
+            }
+        }
+        return DEFAULT_FX_MATERIAL;
+    }   
 
     void ShowPlayerHealParticleInstance()
     {

@@ -487,10 +487,15 @@ public class BladeWeapon : EquippableWeapon, IHitboxHandler
         {
             Vector3 contactPoint = contactBox.hitTerrain.ClosestPoint((positionReference.MainHand.transform.position + positionReference.MainHand.transform.forward * (length / 2f)));
 
+            FXController.FXMaterial fxm = FXController.GetFXMaterialFromPhysicsMaterial(contactBox.hitTerrain.sharedMaterial);
+            AudioClip hitMaterialClip = FXController.GetSwordHitSound(fxm, FXController.DamageSoundState.Weak);
             FXController.CreateFX(FXController.FX.FX_Sparks,
                     contactPoint,
                     Quaternion.identity,
-                    1f);
+                    1f,
+                    hitMaterialClip);
+
+
             wall = false;
         }
     }
