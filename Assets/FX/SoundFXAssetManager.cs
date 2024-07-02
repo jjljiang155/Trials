@@ -89,6 +89,7 @@ public class SoundFXAssetManager : MonoBehaviour
             audioClip = AudioClip.Create("Empty Clip", 1, 2, 48000, false);
         }
         audioClip.name = path;
+
         foreach (var name in names)
         {
             soundEffects.Add(name, new AudioClip[] { audioClip });
