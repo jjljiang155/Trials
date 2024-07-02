@@ -1,6 +1,5 @@
 using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.Events;
@@ -68,7 +67,7 @@ public class Carryable : MonoBehaviour
             player.Carry(this);
             StartCarry();
         }
-        
+
     }
 
     public void Throw(Vector3 force)
