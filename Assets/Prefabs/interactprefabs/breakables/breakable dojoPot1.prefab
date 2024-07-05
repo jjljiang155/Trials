@@ -263,6 +263,11 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8200497149728205731, guid: 8c3ff9fa83c44db43a5282fffbb4f1e3,
+        type: 3}
+      propertyPath: eulerOffset.x
+      value: -90
+      objectReference: {fileID: 0}
     - target: {fileID: 8217355939673338158, guid: 8c3ff9fa83c44db43a5282fffbb4f1e3,
         type: 3}
       propertyPath: m_LocalPosition.y

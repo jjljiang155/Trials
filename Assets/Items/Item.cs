@@ -12,8 +12,13 @@ public class Item : ScriptableObject
     public int MaxStackSize = 0;
     public int Quantity = 1;
     [SerializeField, Tooltip("Defaults to asset name if left blank")]
-    string invIdOverride;
-    public string InvId { get { return invIdOverride.Trim() == "" ? name : invIdOverride; } }
+    string invIdOverride = "";
+    public string InvId {
+        get
+        {
+            return (invIdOverride == null || invIdOverride.Trim() == "") ? name : invIdOverride;
+        }
+    }
     public GameObject prefab;
     public Sprite displayImage;
     public Color displayColor = Color.white;

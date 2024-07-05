@@ -119,9 +119,9 @@ public static class DebugReflectionMethods
             if (targetInventory != null)
             {
                 targetInventory.Add(item);
-                if (item is Equippable)
+                if (item is Equippable equippable)
                 {
-                    bool success = targetInventory.AutoEquip((Equippable)item);
+                    bool success = targetInventory.AutoEquip(equippable);
                     if (success)
                     {
                         Debug.Log("Added & Equipped " + item.name);

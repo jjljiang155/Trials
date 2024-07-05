@@ -218,6 +218,14 @@ PrefabInstance:
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 768677803866113714}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 54c8c8bc8cebe9342944e416803b9c29,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5782486902243767267}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 54c8c8bc8cebe9342944e416803b9c29,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8618288553133245302}
   m_SourcePrefab: {fileID: 100100000, guid: 54c8c8bc8cebe9342944e416803b9c29, type: 3}
 --- !u!4 &3528801290959287156 stripped
 Transform:
@@ -296,3 +304,37 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   alsoDisable: 0
+--- !u!114 &5782486902243767267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4301785090513512910}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c0934fdf858725428722a7f2bd8fd24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  terrainMask:
+    serializedVersion: 2
+    m_Bits: 83888384
+  height: 2
+  yOffset: 1
+  eulerOffset: {x: 0, y: 0, z: 0}
+--- !u!208 &8618288553133245302
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4301785090513512910}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 1.0040001, y: 1.0070001, z: 1.006}
+  m_MoveThreshold: 0.1
+  m_Carve: 0
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: -0.001, z: -0.001}
+  m_TimeToStationary: 0.5

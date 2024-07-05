@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 5987735291857643753}
   - component: {fileID: 1936646194501032077}
   - component: {fileID: 6161927618214937056}
+  - component: {fileID: 8200497149728205731}
   m_Layer: 10
   m_Name: breakable pot
   m_TagString: Untagged
@@ -65,7 +66,7 @@ Rigidbody:
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
   m_UseGravity: 1
-  m_IsKinematic: 0
+  m_IsKinematic: 1
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
@@ -115,6 +116,8 @@ MonoBehaviour:
   player: {fileID: 0}
   yOffset: 0.05
   dropVector: {x: 1.5, y: 2}
+  dropExtents: 0
+  heightOffset: 0
   isBeingCarried: 0
   eulerCarryRotationOffset: {x: 0, y: 0, z: 0}
   playClipOnPickup: 1
@@ -218,8 +221,12 @@ MonoBehaviour:
     OnHitWeakness:
       m_PersistentCalls:
         m_Calls: []
-    didCrit: 0
-    timeDelayed: 0
+    result:
+      didCrit: 0
+      timeDelayed: 0
+      didHitWeakness: 0
+      didKill: 0
+      damageAmount: 0
     hitboxSource: {fileID: 0}
     source: {fileID: 0}
     friendlyGroup: 0
@@ -282,6 +289,23 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.95, y: 0.95, z: 0.95}
   m_Center: {x: 0, y: 0.5, z: 0}
+--- !u!114 &8200497149728205731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 211171209174470605}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c0934fdf858725428722a7f2bd8fd24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  terrainMask:
+    serializedVersion: 2
+    m_Bits: 83888384
+  height: 1
+  yOffset: 0
 --- !u!1 &7625128466103189986
 GameObject:
   m_ObjectHideFlags: 0
