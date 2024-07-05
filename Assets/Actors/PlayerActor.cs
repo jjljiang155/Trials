@@ -3403,6 +3403,12 @@ public class PlayerActor : Actor, IAttacker, IDamageable
             swimCollider = waterHit.collider;
             waterHeight = swimCollider.bounds.center.y + swimCollider.bounds.extents.y;
             bool didWadingHit = Physics.Raycast(this.transform.position + Vector3.up * cc.height, Vector3.down, out RaycastHit wadingHit, 10f, MaskReference.Terrain);
+            if (didWadingHit && wadingHit.distance < waterHit.distance)
+            {
+                // we're actually on terrain, but there's a water collider right beneath it
+                wading = false;
+                return false;
+            }
             float slopeAngle = -1f;
             if (didWadingHit)
             {

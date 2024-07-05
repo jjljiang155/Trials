@@ -3,11 +3,21 @@ guid: 720bc2d1b3f33a2488864066f6e59e03
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shader_Graphs_WatercolorWaterShader
+    second: {fileID: 2100000, guid: cf89d39a1a47f2c45b7359e34749a334, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shader_Graphs_WatercolorWaterShader-flow
+    second: {fileID: 2100000, guid: b18c8796f76bc6145b0c56c37171944c, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
-    materialSearch: 1
+    materialSearch: 2
     materialLocation: 1
   animations:
     legacyGenerateAnimations: 4
