@@ -180,6 +180,7 @@ GameObject:
   - component: {fileID: 6413615272169225892}
   - component: {fileID: 6413615272169225896}
   - component: {fileID: 4483362473116470504}
+  - component: {fileID: 10419338411732093}
   m_Layer: 10
   m_Name: grass - cuttable
   m_TagString: Untagged
@@ -197,7 +198,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 35.57, y: 1.003, z: -17.8}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.5, y: 1.5, z: 1.5}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 6413615272146200967}
@@ -299,6 +300,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   recoilOnFail: 1
+  breakDelay: -1
   drops: []
   dropPrefab: {fileID: 7965028862543206387, guid: 25ff536c11f46cb48a1af06491647a69,
     type: 3}
@@ -319,6 +321,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   alsoDisable: 0
+--- !u!114 &10419338411732093
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6413615272169225895}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c0934fdf858725428722a7f2bd8fd24, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  terrainMask:
+    serializedVersion: 2
+    m_Bits: 83888384
 --- !u!1001 &3195751605228122795
 PrefabInstance:
   m_ObjectHideFlags: 0
